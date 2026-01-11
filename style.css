@@ -1,0 +1,81 @@
+:root {
+  --yes-color: #2ecc71;
+  --no-color: #e74c3c;
+  --text-color: #333;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fce4ec; /* Light romantic pink */
+  overflow: hidden;
+}
+
+.wrapper {
+  text-align: center;
+  width: 90%;
+}
+
+.question {
+  font-size: 1.8rem;
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.gif {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* Symmetrical spacing */
+  position: relative;
+  height: 60px; /* Space for buttons to sit in */
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 50px; /* Rounded pill shape */
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.yes-btn {
+  background-color: var(--yes-color);
+  color: white;
+}
+
+.no-btn {
+  background-color: var(--no-color);
+  color: white;
+  /* Start relative, then JS turns it absolute */
+  position: relative;
+  z-index: 999;
+}
+
+/* Mobile specific adjustment */
+@media (max-width: 480px) {
+  .question {
+    font-size: 1.5rem;
+  }
+  button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
